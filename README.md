@@ -1,7 +1,7 @@
 # PokeBrawl
 
 **Real-time 3D Pokémon battles**, built in Godot with the models of Cobblemon and the artists credited below.
-352 Pokémon, 59 Mega Evolutions and battle forms, 13 arenas: against the computer, 1 vs 1 online,
+408 Pokémon, 64 Mega Evolutions and battle forms, 15 arenas: against the computer, 1 vs 1 online,
 or a free-for-all for up to 4 players.
 
 PokeBrawl is a free, non-profit fan project. This repository holds the game's builds: the
@@ -50,15 +50,15 @@ Inside the zips: the game (with its music), `CREDITS.txt` and `GODOT-LICENSES.tx
 
 ## What is in
 
-- **352 Pokémon** (the full list is below), each with its own model, animations, cry and
+- **408 Pokémon** (the full list is below), each with its own model, animations, cry and
   way of moving: speed, jumps, dodges and, for many, flight.
-- **408 moves and 135 abilities** from the games. Pick each Pokémon's four moves and
+- **435 moves and 149 abilities** from the games. Pick each Pokémon's four moves and
   its ability from what it learns; every move shows its power, cooldown, reach and timings.
 - **Mega Evolution:** deal damage to fill the Mega bar, then Mega Evolve once per battle for
-  20 seconds after a 2-second transformation. 59 forms, among them both Charizard and Mewtwo X/Y, the
+  20 seconds after a 2-second transformation. 64 forms, among them both Charizard and Mewtwo X/Y, the
   Legends Z-A Megas (Garchomp Z, Lucario Z, Greninja, Dragonite, Chandelure...) and Mega
   Rayquaza.
-- **Forms picked in the lobby:** 14 forms in all, e.g. Urshifu's two styles and Toxtricity's Amped and Low Key forms.
+- **Forms picked in the lobby:** 33 forms in all, e.g. Urshifu's two styles and Toxtricity's Amped and Low Key forms.
 - **Block & Parry:** hold Block to guard, tap it just before a hit to parry and leave the attacker open.
 - **Languages:** English, Português (Brasil) and Español, picked on the first start.
 - **Teams of three** with switching, a **random team** pick (hidden until the battle), and
@@ -66,7 +66,7 @@ Inside the zips: the game (with its music), `CREDITS.txt` and `GODOT-LICENSES.tx
 - **Ditto** with its own fifth move, Transform: it becomes an exact copy of its rival.
 - **Modes:** Battle against the computer (easy, normal, hard), Training, **Online 1 vs 1** and
   **Online free-for-all** for up to 4 players.
-- **13 arenas:**
+- **15 arenas:**
   - **Night Stadium:** A Galar stadium at night, packed and walled all round: nobody falls off.
   - **Grand Stadium:** The Night Stadium at almost five times the size, playable right up to the wall: room for big Pokémon and free-for-alls.
   - **Floating Stadium:** A platform over the void. Whoever is pushed off the edge is out.
@@ -79,6 +79,8 @@ Inside the zips: the game (with its music), `CREDITS.txt` and `GODOT-LICENSES.tx
   - **Seashell Cove:** A sunny beach in a tropical cove: firm sand fenced by a rope, palm trees, a pier and soft waves rolling in. No tricks, no hazards: just the fight. Keep an eye on the waterline, someone lives there.
   - **Sandveil Ruins:** Old sandstone ruins in a sunny desert: a paved courtyard half buried in sand, broken pillars and an oasis with palms behind the wall. Now and then a sandstorm gust sweeps through and pushes everyone along: the sand starts streaming first, so you see it coming.
   - **Lumière Plaza:** A city plaza at dusk: cobblestones inside a stone balustrade, cafés with string lights, a fountain and a tall tower glowing over the roofs. No tricks, no hazards: just the fight.
+  - **Gigas Temple:** An old temple courtyard deep in the snow: pale flagstones, a low stone wall, snowy pines and a great white temple at the end of the path. No tricks, no hazards: just the fight. And in front of the temple, Regigigas watches over it.
+  - **Kalos League:** The Kalos League's great round arena, where its machines rebuild the field during the battle. Every 45 seconds the lights flash, the panels flip and a new field rises: rock and waterfall, grass, ice or water. The whole stadium changes with it, and each field fights a little differently.
   - **Starfall Altar:** A round altar of black stone adrift among the stars, a silver Poké Ball engraved in its floor. No tricks, no hazards: just the fight. Whoever goes over the edge is out.
 - **Status conditions** as in the games, adapted to real time (burn, paralysis, poison, bad
   poison, sleep, freeze), confusion, stat changes and **weather** (sun, rain, sandstorm, snow),
@@ -108,7 +110,7 @@ Every key can be changed in *Options*, also during a battle from the pause menu.
 ## The roster
 
 <details>
-<summary><b>All 352 Pokémon</b>, with their forms and Mega Evolutions (click to open)</summary>
+<summary><b>All 408 Pokémon</b>, with their forms and Mega Evolutions (click to open)</summary>
 
 | # | Pokémon | Types | Forms (picked in the lobby) | Mega Evolution / battle forms |
 |---|---|---|---|---|
@@ -120,7 +122,7 @@ Every key can be changed in *Options*, also during a battle from the pause menu.
 | 6 | **Lucario** | Fighting / Steel |  | Mega Lucario, Mega Lucario Z |
 | 7 | **Gengar** | Ghost / Poison |  | Mega Gengar |
 | 8 | **Garchomp** | Dragon / Ground |  | Mega Garchomp, Mega Garchomp Z |
-| 9 | **Greninja** | Water / Dark |  | Mega Greninja |
+| 9 | **Greninja** | Water / Dark |  | Mega Greninja, Ash-Greninja |
 | 10 | **Scizor** | Bug / Steel |  | Mega Scizor |
 | 11 | **Arcanine** | Fire | Arcanine |  |
 | 12 | **Alakazam** | Psychic |  | Mega Alakazam |
@@ -155,7 +157,7 @@ Every key can be changed in *Options*, also during a battle from the pause menu.
 | 41 | **Bellibolt** | Electric |  |  |
 | 42 | **Vanilluxe** | Ice |  |  |
 | 43 | **Marshadow** | Fighting / Ghost |  |  |
-| 44 | **Raichu** | Electric |  | Mega Raichu X, Mega Raichu Y |
+| 44 | **Raichu** | Electric | Raichu | Mega Raichu X, Mega Raichu Y |
 | 45 | **Nidoking** | Poison / Ground |  |  |
 | 46 | **Gyarados** | Water / Flying |  | Mega Gyarados |
 | 47 | **Electivire** | Electric |  |  |
@@ -464,6 +466,62 @@ Every key can be changed in *Options*, also during a battle from the pause menu.
 | 350 | **Klinklang** | Steel |  |  |
 | 351 | **Meltan** | Steel |  |  |
 | 352 | **Melmetal** | Steel |  |  |
+| 353 | **Rockruff** | Rock | Rockruff |  |
+| 354 | **Lycanroc** | Rock | Lycanroc, Lycanroc |  |
+| 355 | **Tatsugiri** | Dragon / Water | Tatsugiri, Tatsugiri | Mega Tatsugiri |
+| 356 | **Dondozo** | Water |  |  |
+| 357 | **Bonsly** | Rock |  |  |
+| 358 | **Sudowoodo** | Rock |  |  |
+| 359 | **Azurill** | Normal / Fairy |  |  |
+| 360 | **Marill** | Water / Fairy |  |  |
+| 361 | **Azumarill** | Water / Fairy |  |  |
+| 362 | **Ekans** | Poison |  |  |
+| 363 | **Arbok** | Poison |  |  |
+| 364 | **Exeggcute** | Grass / Psychic |  |  |
+| 365 | **Exeggutor** | Grass / Psychic | Exeggutor |  |
+| 366 | **Rotom** | Electric / Ghost | Rotom, Rotom, Rotom, Rotom, Rotom |  |
+| 367 | **Turtwig** | Grass |  |  |
+| 368 | **Grotle** | Grass |  |  |
+| 369 | **Torterra** | Grass / Ground |  |  |
+| 370 | **Mankey** | Fighting |  |  |
+| 371 | **Primeape** | Fighting |  |  |
+| 372 | **Annihilape** | Fighting / Ghost |  |  |
+| 373 | **Basculin** | Water | Basculin, Basculin |  |
+| 374 | **Basculegion** | Water / Ghost | Basculegion |  |
+| 375 | **Bruxish** | Water / Psychic |  |  |
+| 376 | **Finizen** | Water |  |  |
+| 377 | **Palafin** | Water | Palafin |  |
+| 378 | **Fennekin** | Fire |  |  |
+| 379 | **Braixen** | Fire |  |  |
+| 380 | **Delphox** | Fire / Psychic |  | Mega Delphox |
+| 381 | **Cyndaquil** | Fire |  |  |
+| 382 | **Quilava** | Fire |  |  |
+| 383 | **Typhlosion** | Fire | Typhlosion |  |
+| 384 | **Venipede** | Bug / Poison |  |  |
+| 385 | **Whirlipede** | Bug / Poison |  |  |
+| 386 | **Scolipede** | Bug / Poison |  | Mega Scolipede |
+| 387 | **Pansage** | Grass |  |  |
+| 388 | **Simisage** | Grass |  |  |
+| 389 | **Pansear** | Fire |  |  |
+| 390 | **Simisear** | Fire |  |  |
+| 391 | **Panpour** | Water |  |  |
+| 392 | **Simipour** | Water |  |  |
+| 393 | **Scorbunny** | Fire |  |  |
+| 394 | **Raboot** | Fire |  |  |
+| 395 | **Cinderace** | Fire |  |  |
+| 396 | **Mareanie** | Poison / Water |  |  |
+| 397 | **Toxapex** | Poison / Water |  |  |
+| 398 | **Porygon** | Normal |  |  |
+| 399 | **Porygon2** | Normal |  |  |
+| 400 | **Throh** | Fighting |  |  |
+| 401 | **Goomy** | Dragon |  |  |
+| 402 | **Sliggoo** | Dragon | Sliggoo |  |
+| 403 | **Goodra** | Dragon | Goodra |  |
+| 404 | **Kleavor** | Bug / Rock |  |  |
+| 405 | **Heracross** | Bug / Fighting |  | Mega Heracross |
+| 406 | **Makuhita** | Fighting |  |  |
+| 407 | **Hariyama** | Fighting |  |  |
+| 408 | **Celesteela** | Steel / Flying |  |  |
 
 </details>
 
@@ -498,9 +556,12 @@ On the Discord server:
 - **Glitchscar**: the Raikou, Entei, Suicune and Hydrapple models, animations and textures, donated to PokeBrawl.
 - **MysticMons** (modrinth.com/mod/mysticmons, MIT): the Buzzwole and Pheromosa models, used with iMystxc's permission.
 - **Presii**: the Mega Venusaur and Mega Sableye models, used with the artist's permission.
+- **Planeta Cobblemon** team ([Planeta Cobblemon's Pokémon Pack](https://modrinth.com/datapack/planeta-cobblemon-pokemon-pack),
+  [discord.gg/planetacobblemon](https://discord.gg/invite/planetacobblemon)): the Celesteela model, animations and textures,
+  used and adapted with the team's permission.
 - **Lenka** ([CobbleMotion](https://modrinth.com/resourcepack/cobblemotion)): the animations of many Pokémon (among them
   Sceptile, Scizor, Zoroark, Samurott, Decidueye, Electivire, Empoleon, Toucannon, Greninja, Gengar and
-  Tyranitar, Spheal, Sealeo, Walrein, Lairon, Aggron, Quagsire, Incineroar, Scrafty, Ninetales and Sirfetch'd) and the Bounsweet, Steenee and Tsareena models, used with the artist's permission.
+  Tyranitar, Spheal, Sealeo, Walrein, Lairon, Aggron, Quagsire, Incineroar, Scrafty, Ninetales, Sirfetch'd and Basculegion) and the Bounsweet, Steenee and Tsareena models, used with the artist's permission.
 - **Music:** Pokémon arrangements by **The Noble Demon**
   ([youtube.com/@TheNobleDemon](https://www.youtube.com/@TheNobleDemon)), used with credit as permitted by the artist; the
   original compositions are by GAME FREAK's composers.
